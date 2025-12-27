@@ -253,13 +253,6 @@ npm run build
 - Profile photos stored as base64 in localStorage
 - No sensitive data handling
 
-## 📄 License
-
-This project is created for educational and portfolio purposes.
-
-## 🤝 Contributing
-
-This is a personal project. For suggestions or improvements, please open an issue or contact the maintainer.
 
 ## 📞 Support
 
